@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Gamer Pro",
+    "price": 899990,
+    "category": "Tecnología",
+    "description": "Laptop de alto rendimiento para gaming y trabajo profesional."
+  },
+  {
+    "id": 2,
+    "name": "Auriculares Inalámbricos",
+    "price": 45990,
+    "category": "Audio",
+    "description": "Auriculares con cancelación de ruido y 30 horas de batería."
+  },
+  {
+    "id": 3,
+    "name": "Smartwatch Deportivo",
+    "price": 129990,
+    "category": "Wearables",
+    "description": "Reloj inteligente con GPS, monitor cardíaco y resistencia al agua."
+  },
+  {
+    "id": 4,
+    "name": "Teclado Mecánico RGB",
+    "price": 69990,
+    "category": "Periféricos",
+    "description": "Teclado mecánico con switches Cherry MX y retroiluminación RGB."
+  },
+  {
+    "id": 5,
+    "name": "Monitor 27\" 4K",
+    "price": 249990,
+    "category": "Tecnología",
+    "description": "Monitor IPS 4K con HDR y 144Hz para gaming."
+  },
+  {
+    "id": 6,
+    "name": "Mouse Ergonómico",
+    "price": 34990,
+    "category": "Periféricos",
+    "description": "Mouse inalámbrico con diseño ergonómico y 6 botones programables."
+  },
+  {
+    "id": 7,
+    "name": "Webcam Full HD",
+    "price": 54990,
+    "category": "Tecnología",
+    "description": "Webcam con micrófono integrado y autofoco."
+  },
+  {
+    "id": 8,
+    "name": "Base de Carga Múltiple",
+    "price": 29990,
+    "category": "Accesorios",
+    "description": "Base de carga inalámbrica para smartphone, reloj y audífonos."
+  }
+]
